@@ -1,0 +1,126 @@
+{
+    "invScaleBool": false,
+    "inventoryScale": 1.0,
+    "macrosList": [
+        {
+            "keyBinding": -1,
+            "command": ""
+        }
+    ],
+    "macrosSkyBlockOnly": false,
+    "aliasList": [
+        {
+            "alias": "",
+            "command": ""
+        }
+    ],
+    "ignoreReverseThirdPerson": false,
+    "dynamicKey": -1,
+    "customBlockOutlines": false,
+    "blockOutlineThickness": 3,
+    "blockOutlineColor": 16777215,
+    "abiPhoneDND": false,
+    "abiPhoneCallerID": false,
+    "toolTipFeatures": false,
+    "tooltipScale": 1.0,
+    "statusEffectHidden": false,
+    "inactiveEffigyDisplay": false,
+    "disableExplosionParticles": false,
+    "hideArmorOverlay": false,
+    "hideHungerOverlay": false,
+    "animationPreset": {
+        "posX": 0,
+        "posY": 0,
+        "posZ": 0,
+        "rotX": 0,
+        "rotY": 0,
+        "rotZ": 0,
+        "scale": 0.67,
+        "swingDuration": 15,
+        "cancelReEquip": false,
+        "rotationlessDrink": true
+    },
+    "duraCooldown": false,
+    "alarmTimeout": 0,
+    "arachneKeeperWaypoints": false,
+    "arachneSpawnTimer": false,
+    "bridgeFormatter": false,
+    "bridgeBotName": "Dilkur",
+    "bridgeNameColor": 16755200,
+    "positions": {
+        "speed_hud": {
+            "xPos": 0,
+            "yPos": 0,
+            "scale": 1.6367052
+        },
+        "movement_hud": {
+            "xPos": 0,
+            "yPos": 0,
+            "scale": 1.5052
+        },
+        "hp_hud": {
+            "xPos": 0,
+            "yPos": 0,
+            "scale": 1.2286775
+        },
+        "def_hud": {
+            "xPos": 0,
+            "yPos": 0,
+            "scale": 1.189786
+        },
+        "stack_hud": {
+            "xPos": 0,
+            "yPos": 0,
+            "scale": 1.2318832
+        },
+        "mana_hud": {
+            "xPos": 0,
+            "yPos": 0,
+            "scale": 1.2286775
+        },
+        "visitors": {
+            "xPos": 0,
+            "yPos": 0,
+            "scale": 1.101687
+        },
+        "composter": {
+            "xPos": 0,
+            "yPos": 0,
+            "scale": 0.9619154
+        },
+        "pitch_yaw": {
+            "xPos": 0,
+            "yPos": 0,
+            "scale": 0.9619154
+        }
+    },
+    "hudifyActionBar": false,
+    "showEHP": false,
+    "hideHeldItemTooltip": false,
+    "showEtherwarpPreview": false,
+    "etherwarpPreviewColor": -2013200640,
+    "etherwarpInvalidPreviewColor": -1996554240,
+    "announceMinis": false,
+    "boxMinis": false,
+    "attunementDisplay": false,
+    "hideFireOverlay": false,
+    "hideLightning": false,
+    "cleanBlaze": false,
+    "timeSlayerBoss": false,
+    "hideNonCrits": false,
+    "truncateDamage": false,
+    "hideCrits": false,
+    "visitorHud": false,
+    "showComposterInfo": false,
+    "slayerKillTime": false,
+    "visitorAlert": false,
+    "persistentVisitorAlert": false,
+    "brokenHypNotif": false,
+    "steakDisplay": false,
+    "ichorHighlight": false,
+    "speedHud": false,
+    "speedBpsHud": false,
+    "pitchYawDisplay": false,
+    "hideScoreboardNumbers": false,
+    "showPauseMenuButton": false
+}

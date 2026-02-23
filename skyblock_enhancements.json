@@ -1,0 +1,10 @@
+{
+  "showMissingEnchantments": true,
+  "showWhenPressingShift": true,
+  "disableCommandConfirmation": true,
+  "enableItemGlowOutline": true,
+  "showThoughWalls": true,
+  "setItemGlowOutlineDistance": 64,
+  "noDoubleSneak": true,
+  "disableResourcePackCompatibilityWaring": true
+}

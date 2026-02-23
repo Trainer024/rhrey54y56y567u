@@ -1,0 +1,22 @@
+{
+	"profiles": {
+		"6dd61d88-8045-472c-baa8-53bbc7c17e8a": {
+			"skillLevels": {},
+			"skillWisdom": {
+				"COMBAT": 56,
+				"MINING": 35,
+				"FARMING": 25,
+				"FORAGING": 25,
+				"FISHING": 22,
+				"ENCHANTING": 20,
+				"ALCHEMY": 20,
+				"TAMING": 0,
+				"CARPENTRY": 0,
+				"RUNECRAFTING": 0,
+				"SOCIAL": 0,
+				"HUNTING": 0
+			},
+			"lastGaveFetchurItem": 1
+		}
+	}
+}

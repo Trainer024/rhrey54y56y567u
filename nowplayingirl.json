@@ -1,0 +1,10 @@
+{
+  "enabled": true,
+  "position": "BOTTOM_RIGHT",
+  "scale": 1.0,
+  "opacity": 0.9,
+  "rotationSpeed": 1.0,
+  "showAlbumArt": true,
+  "theme": "CHERRY_BLOSSOM",
+  "pollingIntervalMs": 1000
+}
